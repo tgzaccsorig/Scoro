@@ -41,7 +41,7 @@ lines:
   - "&f⏱ В игре: &b{playtime}"
   - "&f🌐 Онлайн: &a{online}&7/&a{max}"
   - "&8&m                    "
-  - "&e&lgoodbadworld.falixsrv.me"
+  - "&e&lgoodbadworld.minecraft.how"
 
 # Что показывать, если игрок не в клане
 no-clan: "&7Нет"
