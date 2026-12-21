@@ -1,0 +1,78 @@
+# Интервал обновления в тиках (20 тиков = 1 секунда)
+update-interval: 20
+
+# Заголовок сверху
+title: "&6&l✦ &e&lgoodbadworld &6&l✦"
+
+# Строки scoreboard (сверху вниз). Максимум 15 строк.
+#
+# Переменные:
+#   {nick}          ник игрока
+#   {ping}          пинг
+#   {money}         деньги
+#   {rank}          привилегия
+#   {kills}         убийств игроков
+#   {deaths}        смертей
+#   {kd}            соотношение убийств к смертям
+#   {mobs}          убито мобов
+#   {playtime}      время в игре
+#   {online}        сколько игроков онлайн
+#   {max}           максимум игроков на сервере
+#   {tps}           нагрузка сервера (TPS)
+#   {clan}          клан: [ТЕГ] Название (цветом клана)
+#   {clan_tag}      только тег клана
+#   {clan_name}     только название клана
+#   {clan_coins}    клан-коины в казне клана
+#   {clan_members}  игроков в клане (например 5/20)
+#   {clan_role}     роль игрока в клане
+# Также можно писать любые плейсхолдеры PlaceholderAPI, например %player_health%
+lines:
+  - "&f👤 Ник: &a{nick}"
+  - "&f📶 Пинг: {ping}"
+  - "&f💰 Деньги: &e{money}"
+  - "&f👑 Привилегия: {rank}"
+  - " "
+  - "&f⚔ Убийств: &a{kills}"
+  - "&f☠ Смертей: &c{deaths}"
+  - "&f📊 K/D: &e{kd}"
+  - " "
+  - "&f🛡 Клан: {clan}"
+  - "&f💎 Казна: {clan_coins}"
+  - "&f⏱ В игре: &b{playtime}"
+  - "&f🌐 Онлайн: &a{online}&7/&a{max}"
+  - "&8&m                    "
+  - "&e&lgoodbadworld.falixsrv.me"
+
+# Что показывать, если игрок не в клане
+no-clan: "&7Нет"
+no-clan-coins: "&7—"
+
+# Плейсхолдер денег, если нет Vault (нужен PlaceholderAPI). Можно оставить пустым.
+money-placeholder: "%vault_eco_balance_formatted%"
+
+# Символ валюты, если деньги берутся из Vault
+currency-symbol: "$"
+
+# Привилегия игрока (нужен PlaceholderAPI + LuckPerms).
+# Группа берётся из LuckPerms: %luckperms_primary_group_name%
+rank-placeholder: "%luckperms_primary_group_name%"
+
+# Что показывать, если привилегии нет
+no-rank: "&7Игрок"
+
+# Красивые названия групп (слева - имя группы в LuckPerms маленькими буквами)
+rank-names:
+  default: "&7Игрок"
+  vip: "&6&lVIP"
+  premium: "&b&lPremium"
+  moder: "&2&lМодератор"
+  admin: "&c&lАдмин"
+  owner: "&4&lВладелец"
+
+# Сообщения
+messages:
+  toggled-on: "&aScoreboard включён."
+  toggled-off: "&cScoreboard выключен."
+  reloaded: "&aКонфиг перезагружен."
+  no-permission: "&cУ вас нет прав."
+  players-only: "Только для игроков."
